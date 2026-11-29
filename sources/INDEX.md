@@ -1,6 +1,6 @@
 # Source documents
 
-81 documents, one folder each. Humans read the original (`document.pdf`, or `document.html` for web saves); AI readers use `text.md`. See [README.md](README.md) for the rule. PDFs are downloadable at `/documents/<id>.pdf`; `links.json` maps bibliographic source ids onto these shelf ids.
+97 documents, one folder each. Humans read the original (`document.pdf`, or `document.html` for web saves); AI readers use `text.md`. See [README.md](README.md) for the rule. PDFs are downloadable at `/documents/<id>.pdf`; `links.json` maps bibliographic source ids onto these shelf ids.
 
 | id | original | ai text | figures |
 | --- | --- | --- | --- |
@@ -13,9 +13,10 @@
 | `cn106928486b` | [575 KB](<cn106928486b/document.pdf>) | [text.md](<cn106928486b/text.md>) | 15 |
 | `csp-2012-santa-fe-launch` | [7.4 MB](<csp-2012-santa-fe-launch/document.html>) | [text.md](<csp-2012-santa-fe-launch/text.md>) | — |
 | `cu2o-ag2moo4-2024-photocatalyst` | [11.7 MB](<cu2o-ag2moo4-2024-photocatalyst/document.pdf>) | [text.md](<cu2o-ag2moo4-2024-photocatalyst/text.md>) | 21 |
+| `defenzo-2020-materials` | — (original not yet shelved; open access via PMC, see SOURCE.md) | — | — |
 | `dynamig-2017-stratford` | [46 KB](<dynamig-2017-stratford/document.html>) | [text.md](<dynamig-2017-stratford/text.md>) | — |
 | `ecomegot-2025-labels-guide` | [11.4 MB](<ecomegot-2025-labels-guide/document.pdf>) | [text.md](<ecomegot-2025-labels-guide/text.md>) | 19 |
-| `espr-2021-challenges-review` | [724 KB](<ese-2021-challenges-review/document.pdf>) | [text.md](<ese-2021-challenges-review/text.md>) | 2 |
+| `espr-2021-challenges-review` | [724 KB](<espr-2021-challenges-review/document.pdf>) | [text.md](<espr-2021-challenges-review/text.md>) | 2 |
 | `evaplus-2024-report` | [1.9 MB](<evaplus-2024-report/document.pdf>) | [text.md](<evaplus-2024-report/text.md>) | 38 |
 | `fr3066128a1-granted` | [278 KB](<fr3066128a1-granted/document.pdf>) | [text.md](<fr3066128a1-granted/text.md>) | 17 |
 | `fr3066128a1-pre-grant` | [283 KB](<fr3066128a1-pre-grant/document.pdf>) | [text.md](<fr3066128a1-pre-grant/text.md>) | 17 |
@@ -69,15 +70,30 @@
 | `tchaomegot-fr3125946b1` | [927 KB](<tchaomegot-fr3125946b1/document.pdf>) | [text.md](<tchaomegot-fr3125946b1/text.md>) | 13 |
 | `teixeira-2016-thesis` | [2 MB](<teixeira-2016-thesis/document.pdf>) | [text.md](<teixeira-2016-thesis/text.md>) | 32 |
 | `teixeira-cellulose-pulp` | [1.8 MB](<teixeira-cellulose-pulp/document.pdf>) | [text.md](<teixeira-cellulose-pulp/text.md>) | 14 |
+| `terracycle-accepted-waste-2012` | [184 KB](<terracycle-accepted-waste-2012/document.pdf>) | [text.md](<terracycle-accepted-waste-2012/text.md>) | — |
+| `terracycle-accepted-waste-poster` | [286 KB](<terracycle-accepted-waste-poster/document.pdf>) | [text.md](<terracycle-accepted-waste-poster/text.md>) | — |
 | `terracycle-bloomberg-2017-profile` | [6 MB](<terracycle-bloomberg-2017-profile/document.html>) | [text.md](<terracycle-bloomberg-2017-profile/text.md>) | — |
 | `terracycle-bloomberg-2022-investigation` | [5.8 MB](<terracycle-bloomberg-2022-investigation/document.html>) | [text.md](<terracycle-bloomberg-2022-investigation/text.md>) | — |
 | `terracycle-brigade-2015` | [1.8 MB](<terracycle-brigade-2015/document.html>) | [text.md](<terracycle-brigade-2015/text.md>) | — |
+| `terracycle-brigade-captures-2016-2017` | [2 captures, 5.1 MB](<terracycle-brigade-captures-2016-2017/>) | [text.md](<terracycle-brigade-captures-2016-2017/text.md>) | — |
 | `terracycle-brigade-faq-captures` | [26 KB](<terracycle-brigade-faq-captures/document.html>) | [text.md](<terracycle-brigade-faq-captures/text.md>) | — |
+| `terracycle-businesses-flyer-2015` | [425 KB](<terracycle-businesses-flyer-2015/document.pdf>) | [text.md](<terracycle-businesses-flyer-2015/text.md>) | — |
 | `terracycle-case-studies-2023` | [5.9 MB](<terracycle-case-studies-2023/document.pdf>) | [text.md](<terracycle-case-studies-2023/text.md>) | 30 |
 | `terracycle-cigwaste-factsheet` | [474 KB](<terracycle-cigwaste-factsheet/document.pdf>) | [text.md](<terracycle-cigwaste-factsheet/text.md>) | 2 |
 | `terracycle-cigwaste-free-program` | [7.6 MB](<terracycle-cigwaste-free-program/document.html>) | [text.md](<terracycle-cigwaste-free-program/text.md>) | — |
+| `terracycle-collect-store-ship-guide` | [392 KB](<terracycle-collect-store-ship-guide/document.pdf>) | [text.md](<terracycle-collect-store-ship-guide/text.md>) | — |
 | `terracycle-community-faq` | [45 KB](<terracycle-community-faq/document.html>) | [text.md](<terracycle-community-faq/text.md>) | — |
+| `terracycle-how-butts-recycled-v1` | [416 KB](<terracycle-how-butts-recycled-v1/document.pdf>) | [text.md](<terracycle-how-butts-recycled-v1/text.md>) | — |
+| `terracycle-how-butts-recycled-v3` | [1.2 MB](<terracycle-how-butts-recycled-v3/document.pdf>) | [text.md](<terracycle-how-butts-recycled-v3/text.md>) | — |
+| `terracycle-municipalities-flyer-2015` | [1.4 MB](<terracycle-municipalities-flyer-2015/document.pdf>) | [text.md](<terracycle-municipalities-flyer-2015/text.md>) | — |
+| `terracycle-posters-current` | [3 files, 1.7 MB](<terracycle-posters-current/>) | [3 texts](<terracycle-posters-current/>) | — |
+| `terracycle-program-instructions-current` | [30.5 MB](<terracycle-program-instructions-current/document.pdf>) | [text.md](<terracycle-program-instructions-current/text.md>) | — |
+| `terracycle-receptacle-specs-v1` | [809 KB](<terracycle-receptacle-specs-v1/document.pdf>) | [text.md](<terracycle-receptacle-specs-v1/text.md>) | — |
+| `terracycle-receptacle-specs-v4` | [4.7 MB](<terracycle-receptacle-specs-v4/document.pdf>) | [text.md](<terracycle-receptacle-specs-v4/text.md>) | — |
+| `terracycle-recycling-instructions-signed` | [2.2 MB](<terracycle-recycling-instructions-signed/document.pdf>) | [text.md](<terracycle-recycling-instructions-signed/text.md>) | — |
 | `terracycle-recycling-process` | [13.8 MB](<terracycle-recycling-process/document.html>) | [text.md](<terracycle-recycling-process/text.md>) | — |
+| `terracycle-spotlight-camano-cottage` | [332 KB](<terracycle-spotlight-camano-cottage/document.pdf>) | [text.md](<terracycle-spotlight-camano-cottage/text.md>) | — |
+| `terracycle-spotlight-san-rafael` | [170 KB](<terracycle-spotlight-san-rafael/document.pdf>) | [text.md](<terracycle-spotlight-san-rafael/text.md>) | — |
 | `terracycle-unsmoke-canada-2026` | [119 KB](<terracycle-unsmoke-canada-2026/document.html>) | [text.md](<terracycle-unsmoke-canada-2026/text.md>) | — |
 | `torkashvand-2019-review` | [733 KB](<torkashvand-2019-review/document.pdf>) | [text.md](<torkashvand-2019-review/text.md>) | 3 |
 | `toxicants-released-tobacco-waste` | [2.3 MB](<toxicants-released-tobacco-waste/document.pdf>) | [text.md](<toxicants-released-tobacco-waste/text.md>) | 7 |
@@ -93,3 +109,5 @@ _The Bloomberg ×2, PharmJ news, and eight session-6 rows are web saves: their o
 _Session 7 (2026-11-26): 16 rows added from the four-agent arena return + operator Addtional + live fetches. Web-save rows: globalnews-2013-vancouver, citylab-2016-simpson, kab-2024-clpp-grants, reynolds-2018-sfntc-milestone, sec-1a-2017-terracycle, terracycle-unsmoke-canada-2026, trentonian-2012-zakes-gamma, royalpurple-2016-conditional-gamma, dynamig-2017-stratford, kab-recyclable-items-guide. New PDFs (ese-2021, kab-2026-litter-study, sou-report, case-studies deck, fact sheet) carry raw pdftotext text.md and PyMuPDF figure pulls — not yet GLM-converted; `terracycle-brigade-faq-captures` holds 16 FAQ captures with the totals-footer series._
 
 _Session 8 (2026-11-26): +1 row — `belmont-2026-city-news`, the operator-saved City News index of belmont.gov, shelved as the negative-result record that closes the M-06 Belmont re-verify task (zero cigarette content on the page; the 2021 article is removed from the CMS and absent from every archive service tried). The session-7 `montalbo-lca-disposal-routes` deck was verified byte-identical to the operator's ResearchGate download and read in full (analysis: M-06 v0.5)._
+
+_Session 17 (2026-11-29): +15 rows — TerraCycle S3 key-mining haul restocks the frozen archive (staged 2026-11-28; self-pushed from the sandbox via the Git Data API). Contents: the brigade-era set (accepted-waste sheet 776 + poster 2873, businesses/municipalities flyers 2015, collect/store/ship guide 360, San Rafael + Camano Cottage spotlights 809/1591, signed recycling instructions 3307, how-butts-recycled v1 3375), the current-era set (how-butts-recycled v3 17129, program instructions 17130, receptacle specs v4 20007, posters 17030/17031/18744), receptacle specs v1, and the two brigade-page Wayback captures 2016-03-02 + 2017-10-23. The operator's 7 uploaded PDFs verified byte-identical to live S3 (sha256 7/7). Multi-file folders kept as sets: `terracycle-brigade-captures-2016-2017` (2 captures) and `terracycle-posters-current` (3 posters). defenzo-2020-materials row added (folder existed since session 2; original not yet shelved); stale ese-2021 link fixed to espr-2021-challenges-review. Count 81 -> 97._
